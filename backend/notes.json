@@ -1,14 +1,6 @@
 [
   {
-    "id": 1719920001001,
-    "text": "Prvi demo zapis – to je testni note za preverjanje API delovanja."
-  },
-  {
-    "id": 1719920001002,
-    "text": "Drugi demo zapis – preveri GET /notes in prikaz v frontendu."
-  },
-  {
-    "id": 1719920001003,
-    "text": "Tretji demo zapis – lahko ga izbrišeš prek DELETE /notes/:id."
+    "id": 2,
+    "text": "Test note 2"
   }
 ]

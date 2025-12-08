@@ -48,4 +48,9 @@ app.delete("/notes/:id", (req, res) => {
     res.json({ success: true });
 });
 
-app.listen(3001, () => console.log("Backend listening on 3001"));
+if (require.main === module) {
+    app.listen(3001, () => console.log("Backend listening on 3001"));
+}
+
+module.exports = app;
+
